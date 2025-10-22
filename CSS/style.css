@@ -1,0 +1,307 @@
+:root {
+  --main-bg-color: #F5F5F5;
+  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 3rem);
+  font-family: "Montserrat", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  /* remove o sublinhado dos links */
+  color: black;
+  /* altera a cor de todos os links das páginas */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background: var(--main-bg-color);
+}
+
+.index {
+    padding: 0 5vw;
+}
+
+/*========================================================
+HEADER
+========================================================*/
+
+header nav {
+    display: flex;
+    justify-content: center;
+}
+header nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border: 2px solid #e5e5e5;
+    border-radius: 30px;
+    margin: 1vw 0;
+    padding: 4px;
+}
+header nav ul li a {
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: block;
+}
+header nav ul li a.atual {
+    color: white;
+    background-color: black;
+}
+
+/*========================================================
+HI
+========================================================*/
+
+section.hi {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 80%;
+    max-width: 800px;
+    margin: 5vw auto 0 auto;
+    padding: 4vw 0;
+    max-width: 880px;
+}
+
+section.hi h1 {
+    color: #1E1E1E;
+    font-size: 3rem;
+}
+
+section.hi p {
+    color: #5A5A5A;
+    font-size: 1.5rem;
+}
+
+section.hi h1 span {
+    font-weight: bold;
+}
+
+/*========================================================
+POSTS
+========================================================*/
+
+section.posts {
+    max-width: 800px;
+    margin: 5vw auto 0 auto;
+    max-width: 880px;
+}
+section.posts > ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0 0 1vw 0;
+}
+
+section.posts > ul > li {
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 1px 1px 4px rgb(210, 210, 210);
+    padding: 1vw;
+}
+
+section.posts > ul > li h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+section.posts > ul > li p {
+    line-height: 1.5rem;
+    color: #757575;
+}
+
+section.posts > ul > li ul {
+    display: flex;
+    gap: 20px;
+}
+
+section.posts > ul > li ul li {
+    border-radius: 20px;
+    padding: 5px;
+    background-color: #e5e5e5;
+    font-weight: bold
+}
+
+/*========================================================
+FOOTER
+========================================================*/
+
+footer {
+    max-width: 800px;
+    margin: 0 auto 0 auto;
+    max-width: 880px;
+    text-align: center;
+    background-color: white;
+    padding: 5px;
+    border-radius: 20px;
+    border: 1px solid #e5e5e5;
+}
+
+/*========================================================
+ABOUT
+========================================================*/
+
+section.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 80%;
+    max-width: 800px;
+    margin: 5vw auto 0 auto;
+    padding: 4vw 0;
+    max-width: 880px;
+}
+
+section.about h1 {
+    color: #1E1E1E;
+    font-size: 3rem;
+}
+
+section.about p {
+    color: #5A5A5A;
+    font-size: 1.5rem;
+}
+
+section.about h1 span {
+    font-weight: bold;
+}
+
+/*========================================================
+PROJECTS
+========================================================*/
+
+section.projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 80%;
+    max-width: 800px;
+    margin: 5vw auto 0 auto;
+    padding: 4vw 0;
+    max-width: 880px;
+}
+
+section.projects h1 {
+    color: #1E1E1E;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+section.projects p {
+    color: #5A5A5A;
+    font-size: 1.5rem;
+}
+section.eco {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 5vw auto 0 auto;
+    width: 80%;
+}
+section.eco h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.eco p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.fin {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 2vw auto 0 auto;
+    width: 80%;
+}
+section.fin h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.fin p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.fin p.img {
+    border-radius: 20px;
+    text-align: center;
+}
+section.agro {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 2vw auto 0 auto;
+    width: 80%;
+}
+section.agro h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.agro p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.pic {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 2vw auto 0 auto;
+    width: 80%;
+}
+section.pic h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.pic p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.pic p.img {
+    border-radius: 20px;
+    text-align: center;
+}
+section.health {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 2vw auto 0 auto;
+    width: 80%;
+}
+section.health h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.health p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.mentor {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    margin: 2vw auto 0 auto;
+    width: 80%;
+}
+section.mentor h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1vw 0 0 2vw;
+}
+section.mentor p {
+    color: #757575;
+    padding: 1vw 0 1vw 2vw;
+    font-size: 0.9rem;
+}
+section.mentor p.img {
+    border-radius: 20px;
+    text-align: center;
+}

@@ -1,6 +1,6 @@
 :root {
   --main-bg-color: #F5F5F5;
-  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 3rem);
+  font-size: clamp(0.9375rem,calc(0.9119rem + 0.3vw), 3rem);
   font-family: "Montserrat", sans-serif;
 }
 
@@ -54,7 +54,7 @@ header nav ul li a.atual {
 HI
 ========================================================*/
 
-section.hi {
+section.banner {
     display: grid;
     grid-template-columns: 1fr 1fr;
     width: 80%;
@@ -64,17 +64,17 @@ section.hi {
     max-width: 880px;
 }
 
-section.hi h1 {
+section.banner h1 {
     color: #1E1E1E;
     font-size: 3rem;
 }
 
-section.hi p {
+section.banner p {
     color: #5A5A5A;
     font-size: 1.5rem;
 }
 
-section.hi h1 span {
+section.banner h1 span {
     font-weight: bold;
 }
 
@@ -115,6 +115,7 @@ section.posts > ul > li p {
 section.posts > ul > li ul {
     display: flex;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 section.posts > ul > li ul li {
@@ -124,6 +125,30 @@ section.posts > ul > li ul li {
     font-weight: bold
 }
 
+/*========================================================
+RESPONSIVIDADE
+========================================================*/
+
+@media only screen and (max-width: 600px) {
+section.banner {
+    display: block;
+}
+section.banner h1 {
+    padding: 0 0 5vw 0;
+}
+section.posts > ul {
+    display: block;
+}
+section.posts > ul >li {
+    margin: 0 0 5vw 0;
+}
+header nav ul li a{
+    padding: 5px 10px;
+}
+header nav ul {
+    gap: 10px;
+}
+}
 /*========================================================
 FOOTER
 ========================================================*/
@@ -140,57 +165,9 @@ footer {
 }
 
 /*========================================================
-ABOUT
-========================================================*/
-
-section.about {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    width: 80%;
-    max-width: 800px;
-    margin: 5vw auto 0 auto;
-    padding: 4vw 0;
-    max-width: 880px;
-}
-
-section.about h1 {
-    color: #1E1E1E;
-    font-size: 3rem;
-}
-
-section.about p {
-    color: #5A5A5A;
-    font-size: 1.5rem;
-}
-
-section.about h1 span {
-    font-weight: bold;
-}
-
-/*========================================================
 PROJECTS
 ========================================================*/
 
-section.projects {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    width: 80%;
-    max-width: 800px;
-    margin: 5vw auto 0 auto;
-    padding: 4vw 0;
-    max-width: 880px;
-}
-
-section.projects h1 {
-    color: #1E1E1E;
-    font-size: 3rem;
-    font-weight: bold;
-}
-
-section.projects p {
-    color: #5A5A5A;
-    font-size: 1.5rem;
-}
 section.eco {
     background-color: white;
     border: 1px solid #e5e5e5;
@@ -304,4 +281,32 @@ section.mentor p {
 section.mentor p.img {
     border-radius: 20px;
     text-align: center;
+}
+
+/*========================================================
+CONNECT
+========================================================*/
+section.apps {
+    max-width: 800px;
+    margin: 0 0 0 25vw;
+    padding: 0 0 5vw 0;
+}
+section.apps ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+section.apps ul svg {
+    width: 10%;
+}
+section.apps ul li {
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 15px;
+}
+section.apps ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
